@@ -1,0 +1,6 @@
+{
+  "name": "Painel Multimídia IA Detector",
+  "description": "Painel completo para upload de mídias com análise avançada de IA para detecção de manipulação, sintéticos e deepfakes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
